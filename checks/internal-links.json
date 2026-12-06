@@ -1,118 +1,14 @@
 {
-  "generatedAt": "2026-10-22T14:39:44.887Z",
+  "generatedAt": "2026-12-06T22:11:03.345Z",
   "base": "https://aetherahealthcare.com",
   "weakThreshold": 3,
   "summary": {
     "moneyPages": 104,
     "orphan": 0,
-    "weak": 8,
+    "weak": 1,
     "sitemapOrphans": 1
   },
   "moneyPages": [
-    {
-      "path": "/services/dermatology-billing/",
-      "kind": "specialty",
-      "contextualInbound": 1,
-      "navigationOnlyInbound": 532,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Dermatology Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/blog/dermatology-medical-billing-guide/"
-      ]
-    },
-    {
-      "path": "/services/cardiology-billing/",
-      "kind": "specialty",
-      "contextualInbound": 2,
-      "navigationOnlyInbound": 531,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Cardiology Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/medical-billing/general-surgery/",
-        "/blog/cardiology-medical-billing-guide/"
-      ]
-    },
-    {
-      "path": "/services/family-medicine-billing/",
-      "kind": "specialty",
-      "contextualInbound": 2,
-      "navigationOnlyInbound": 531,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Family Medicine Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/medical-billing/internal-medicine/",
-        "/blog/family-medicine-billing-guide/"
-      ]
-    },
-    {
-      "path": "/services/orthopedic-billing/",
-      "kind": "specialty",
-      "contextualInbound": 2,
-      "navigationOnlyInbound": 531,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Orthopedic Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/medical-billing/neurology/",
-        "/blog/orthopedic-medical-billing-guide/"
-      ]
-    },
-    {
-      "path": "/services/psychiatry-billing/",
-      "kind": "specialty",
-      "contextualInbound": 2,
-      "navigationOnlyInbound": 531,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Psychiatry Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/medical-billing/pediatrics/",
-        "/blog/behavioral-health-billing-guide/"
-      ]
-    },
-    {
-      "path": "/services/telehealth-billing/",
-      "kind": "specialty",
-      "contextualInbound": 2,
-      "navigationOnlyInbound": 531,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Telehealth Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/",
-        "/services/"
-      ]
-    },
-    {
-      "path": "/services/workers-compensation-billing/",
-      "kind": "specialty",
-      "contextualInbound": 2,
-      "navigationOnlyInbound": 531,
-      "totalInbound": 533,
-      "status": "weak",
-      "topAnchors": [
-        "Workers' Comp Billing (533)"
-      ],
-      "sampleContextualSources": [
-        "/services/",
-        "/specialties/"
-      ]
-    },
     {
       "path": "/specialties/",
       "kind": "specialty",
@@ -138,7 +34,7 @@
       "topAnchors": [
         "Explore Anesthesiology & Interventional Sedation billing (1)",
         "Anesthesiology & Interventional Sedation00100–01999, 99100–99140, 01967–01968 (1)",
-        "Explore Playbook (1)"
+        "Anesthesiology billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -156,7 +52,7 @@
       "topAnchors": [
         "Explore Endoscopic Transnasal Odontoid & Pituitary Skull Base Resection billing (1)",
         "Endoscopic Transnasal Odontoid & Pituitary Skull Base Resection61548, 61575, 621 (1)",
-        "Explore Playbook (1)"
+        "Endoscopic Transnasal Odontoid & Pituitary Skull Base Resection billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -174,7 +70,7 @@
       "topAnchors": [
         "Explore Home Health & Hospice Care billing (1)",
         "Home Health & Hospice CareG0151–G0154, G0299–G0300, Q5001–Q5009, 0023 (HIPPS), G (1)",
-        "Explore Playbook (1)"
+        "Home Health & Hospice Care billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -190,9 +86,8 @@
       "totalInbound": 3,
       "status": "ok",
       "topAnchors": [
-        "Explore Multi-Level Minimally Invasive Adult Spinal Deformity & Lateral Interbod (1)",
-        "Multi-Level Minimally Invasive Adult Spinal Deformity & Lateral Interbody Fusion (1)",
-        "Explore Playbook (1)"
+        "Multi-Level Minimally Invasive Adult Spinal Deformity & Lateral Interbody Fusion (2)",
+        "Explore Multi-Level Minimally Invasive Adult Spinal Deformity & Lateral Interbod (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -210,7 +105,7 @@
       "topAnchors": [
         "Explore Oral & Maxillofacial Surgery (CDT/CPT) billing (1)",
         "Oral & Maxillofacial Surgery (CDT/CPT)21085, 21141–21155, 21193–21206, 21240–212 (1)",
-        "Explore Playbook (1)"
+        "Oral & Maxillofacial Surgery billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -228,7 +123,7 @@
       "topAnchors": [
         "Explore Pain Management & Spine billing (1)",
         "Pain Management & Spine62321–62323, 64483–64484, 64490–64495, 64635–64636 (1)",
-        "Explore Playbook (1)"
+        "Pain Management & Spine billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -246,7 +141,7 @@
       "topAnchors": [
         "Explore Pediatric Targeted Radioiodine & MIBG Therapy for Neuroblastoma billing (1)",
         "Pediatric Targeted Radioiodine & MIBG Therapy for Neuroblastoma79445, 79101, 788 (1)",
-        "Explore Playbook (1)"
+        "Pediatric Targeted Radioiodine & MIBG Therapy for Neuroblastoma billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -264,7 +159,7 @@
       "topAnchors": [
         "Explore Pediatric Total Pancreatectomy with Islet Autotransplantation (TPIAT) bi (1)",
         "Pediatric Total Pancreatectomy with Islet Autotransplantation (TPIAT)48155, 4880 (1)",
-        "Explore Playbook (1)"
+        "Pediatric Total Pancreatectomy with Islet Autotransplantation (TPIAT) billing pl (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -307,6 +202,38 @@
       ]
     },
     {
+      "path": "/services/dermatology-billing/",
+      "kind": "specialty",
+      "contextualInbound": 3,
+      "navigationOnlyInbound": 530,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Dermatology Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/medical-billing/",
+        "/specialties/",
+        "/blog/dermatology-medical-billing-guide/"
+      ]
+    },
+    {
+      "path": "/services/psychiatry-billing/",
+      "kind": "specialty",
+      "contextualInbound": 3,
+      "navigationOnlyInbound": 530,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Psychiatry Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/medical-billing/",
+        "/medical-billing/pediatrics/",
+        "/blog/behavioral-health-billing-guide/"
+      ]
+    },
+    {
       "path": "/medical-billing/addiction-medicine/",
       "kind": "specialty",
       "contextualInbound": 4,
@@ -316,7 +243,7 @@
       "topAnchors": [
         "Explore Addiction Medicine & SUD billing (1)",
         "Addiction Medicine & SUDG2086–G2088, G2074–G2080, H0001, H0004, H0015, H0020, H0 (1)",
-        "Explore Playbook (1)"
+        "Addiction Medicine & SUD billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -335,7 +262,7 @@
       "topAnchors": [
         "Explore General Surgery billing (1)",
         "General SurgeryConfirm current procedure codes and payer requirements (1)",
-        "Explore Playbook (1)"
+        "General Surgery billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -354,7 +281,7 @@
       "topAnchors": [
         "Explore Interventional Radiology & Endovascular billing (1)",
         "Interventional Radiology & Endovascular36200–36248, 37241–37243, 37220–37235, 75 (1)",
-        "Explore Playbook (1)"
+        "Interventional Radiology billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -411,7 +338,7 @@
       "topAnchors": [
         "Explore Complex Orthopedic Oncology & Limb Salvage Reconstruction billing (1)",
         "Complex Orthopedic Oncology & Limb Salvage Reconstruction27075, 27076, 27645, 27 (1)",
-        "Explore Playbook (1)"
+        "Complex Orthopedic Oncology & Limb Salvage Reconstruction billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -430,7 +357,7 @@
       "topAnchors": [
         "Explore Pediatric Epilepsy Surgery & Hemispherotomy billing (1)",
         "Pediatric Epilepsy Surgery & Hemispherotomy61760, 61781, 61533, 61534, 61536, 61 (1)",
-        "Explore Playbook (1)"
+        "Pediatric Epilepsy Surgery & Hemispherotomy billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -447,9 +374,8 @@
       "totalInbound": 4,
       "status": "ok",
       "topAnchors": [
-        "Pediatric Hirschsprung Disease & Transanal Endorectal Pull-Through (TERPT / Soav (2)",
-        "Explore Pediatric Hirschsprung Disease & Transanal Endorectal Pull-Through (TERP (1)",
-        "Explore Playbook (1)"
+        "Pediatric Hirschsprung Disease & Transanal Endorectal Pull-Through (TERPT / Soav (3)",
+        "Explore Pediatric Hirschsprung Disease & Transanal Endorectal Pull-Through (TERP (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -468,13 +394,64 @@
       "topAnchors": [
         "Explore Pediatric Vascular Malformations, Hemangiomas & Sclerotherapy billing (1)",
         "Pediatric Vascular Malformations, Hemangiomas & Sclerotherapy37241, 49185, 37242 (1)",
-        "Explore Playbook (1)"
+        "Pediatric Vascular Malformations, Hemangiomas & Sclerotherapy billing playbook (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
         "/medical-billing/",
         "/specialties/",
         "/medical-billing/pain-management/"
+      ]
+    },
+    {
+      "path": "/services/cardiology-billing/",
+      "kind": "specialty",
+      "contextualInbound": 4,
+      "navigationOnlyInbound": 529,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Cardiology Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/medical-billing/",
+        "/specialties/",
+        "/medical-billing/general-surgery/",
+        "/blog/cardiology-medical-billing-guide/"
+      ]
+    },
+    {
+      "path": "/services/family-medicine-billing/",
+      "kind": "specialty",
+      "contextualInbound": 4,
+      "navigationOnlyInbound": 529,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Family Medicine Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/medical-billing/",
+        "/specialties/",
+        "/medical-billing/internal-medicine/",
+        "/blog/family-medicine-billing-guide/"
+      ]
+    },
+    {
+      "path": "/services/orthopedic-billing/",
+      "kind": "specialty",
+      "contextualInbound": 4,
+      "navigationOnlyInbound": 529,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Orthopedic Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/medical-billing/",
+        "/specialties/",
+        "/medical-billing/neurology/",
+        "/blog/orthopedic-medical-billing-guide/"
       ]
     },
     {
@@ -579,7 +556,7 @@
       "totalInbound": 5,
       "status": "ok",
       "topAnchors": [
-        "Cytoreductive Surgery & Hyperthermic Intraperitoneal Chemotherapy (HIPEC) billin (2)",
+        "Cytoreductive Surgery & Hyperthermic Intraperitoneal Chemotherapy (HIPEC) billin (3)",
         "Explore Cytoreductive Surgery & Hyperthermic Intraperitoneal Chemotherapy (HIPEC (1)",
         "Cytoreductive Surgery & Hyperthermic Intraperitoneal Chemotherapy (HIPEC)49203,  (1)"
       ],
@@ -679,9 +656,8 @@
       "totalInbound": 5,
       "status": "ok",
       "topAnchors": [
-        "Pediatric Single-Ventricle Congenital Heart Disease Palliation (Norwood / Glenn  (3)",
-        "Explore Pediatric Single-Ventricle Congenital Heart Disease Palliation (Norwood  (1)",
-        "Explore Playbook (1)"
+        "Pediatric Single-Ventricle Congenital Heart Disease Palliation (Norwood / Glenn  (4)",
+        "Explore Pediatric Single-Ventricle Congenital Heart Disease Palliation (Norwood  (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -699,7 +675,7 @@
       "totalInbound": 5,
       "status": "ok",
       "topAnchors": [
-        "Pediatric Tracheoesophageal Fistula & Esophageal Atresia (TEF/EA) Repair billing (2)",
+        "Pediatric Tracheoesophageal Fistula & Esophageal Atresia (TEF/EA) Repair billing (3)",
         "Explore Pediatric Tracheoesophageal Fistula & Esophageal Atresia (TEF/EA) Repair (1)",
         "Pediatric Tracheoesophageal Fistula & Esophageal Atresia (TEF/EA) Repair43305, 4 (1)"
       ],
@@ -806,6 +782,42 @@
       ]
     },
     {
+      "path": "/services/telehealth-billing/",
+      "kind": "specialty",
+      "contextualInbound": 5,
+      "navigationOnlyInbound": 528,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Telehealth Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/",
+        "/services/",
+        "/services/psychiatry-billing/",
+        "/blog/behavioral-health-billing-guide/",
+        "/blog/telehealth-billing/"
+      ]
+    },
+    {
+      "path": "/services/workers-compensation-billing/",
+      "kind": "specialty",
+      "contextualInbound": 5,
+      "navigationOnlyInbound": 528,
+      "totalInbound": 533,
+      "status": "ok",
+      "topAnchors": [
+        "Workers' Comp Billing (533)"
+      ],
+      "sampleContextualSources": [
+        "/services/",
+        "/services/orthopedic-billing/",
+        "/specialties/",
+        "/blog/orthopedic-medical-billing-guide/",
+        "/blog/workers-comp-billing/"
+      ]
+    },
+    {
       "path": "/medical-billing/adult-congenital-heart-disease/",
       "kind": "specialty",
       "contextualInbound": 6,
@@ -853,9 +865,8 @@
       "totalInbound": 6,
       "status": "ok",
       "topAnchors": [
-        "Complex Adult Reconstructive Microsurgery & Autologous DIEP Flap Breast Reconstr (4)",
-        "Explore Complex Adult Reconstructive Microsurgery & Autologous DIEP Flap Breast  (1)",
-        "Explore Playbook (1)"
+        "Complex Adult Reconstructive Microsurgery & Autologous DIEP Flap Breast Reconstr (5)",
+        "Explore Complex Adult Reconstructive Microsurgery & Autologous DIEP Flap Breast  (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -1051,9 +1062,8 @@
       "totalInbound": 7,
       "status": "ok",
       "topAnchors": [
-        "Complex Adult Head & Neck Microvascular Free Flap Reconstruction (Fibula / ALT F (5)",
-        "Explore Complex Adult Head & Neck Microvascular Free Flap Reconstruction (Fibula (1)",
-        "Explore Playbook (1)"
+        "Complex Adult Head & Neck Microvascular Free Flap Reconstruction (Fibula / ALT F (6)",
+        "Explore Complex Adult Head & Neck Microvascular Free Flap Reconstruction (Fibula (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -1211,9 +1221,8 @@
       "totalInbound": 7,
       "status": "ok",
       "topAnchors": [
-        "Thoracoabdominal Aortic Aneurysm (TAAA) Repair & Branched/Fenestrated EVAR (FEVA (5)",
-        "Explore Thoracoabdominal Aortic Aneurysm (TAAA) Repair & Branched/Fenestrated EV (1)",
-        "Explore Playbook (1)"
+        "Thoracoabdominal Aortic Aneurysm (TAAA) Repair & Branched/Fenestrated EVAR (FEVA (6)",
+        "Explore Thoracoabdominal Aortic Aneurysm (TAAA) Repair & Branched/Fenestrated EV (1)"
       ],
       "sampleContextualSources": [
         "/case-studies/",
@@ -1267,7 +1276,7 @@
       "totalInbound": 8,
       "status": "ok",
       "topAnchors": [
-        "Complex Adult Retroperitoneal Sarcoma & Multivisceral Compartment Resection bill (5)",
+        "Complex Adult Retroperitoneal Sarcoma & Multivisceral Compartment Resection bill (6)",
         "Explore Complex Adult Retroperitoneal Sarcoma & Multivisceral Compartment Resect (1)",
         "Complex Adult Retroperitoneal Sarcoma & Multivisceral Compartment Resection49203 (1)"
       ],
@@ -1585,7 +1594,7 @@
       "totalInbound": 13,
       "status": "ok",
       "topAnchors": [
-        "Complex Skull Base Cerebrovascular Bypass & Microvascular EC-IC Anastomosis bill (10)",
+        "Complex Skull Base Cerebrovascular Bypass & Microvascular EC-IC Anastomosis bill (11)",
         "Explore Complex Skull Base Cerebrovascular Bypass & Microvascular EC-IC Anastomo (1)",
         "Complex Skull Base Cerebrovascular Bypass & Microvascular EC-IC Anastomosis61711 (1)"
       ],
@@ -1683,7 +1692,7 @@
       "totalInbound": 14,
       "status": "ok",
       "topAnchors": [
-        "Pediatric Sacrococcygeal Teratoma (SCT) & Congenital Presacral Tumor Resection b (11)",
+        "Pediatric Sacrococcygeal Teratoma (SCT) & Congenital Presacral Tumor Resection b (12)",
         "Explore Pediatric Sacrococcygeal Teratoma (SCT) & Congenital Presacral Tumor Res (1)",
         "Pediatric Sacrococcygeal Teratoma (SCT) & Congenital Presacral Tumor Resection49 (1)"
       ],

@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-10-22T14:48:08.736Z",
+  "generatedAt": "2026-12-06T22:34:12.911Z",
   "base": "https://aetherahealthcare.com",
   "total": 10,
-  "errors": 1230,
+  "errors": 294,
   "pages": [
     {
       "path": "/",
-      "issues": 177,
+      "issues": 80,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 111,
-          "sample": "html > body > div:nth-child(3) > section:nth-child(12) > div > div:nth-child(2) > div:nth-child(2) > a > span:nth-child(1)"
+          "count": 60,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div:nth-child(5) > div > div:nth-child(1) > div:nth-child(1) > span"
         },
         {
           "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
+          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.04:1. Recommendation:  change text colour to #fdfeff.",
           "runner": "htmlcs",
-          "count": 64,
+          "count": 18,
           "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div:nth-child(5) > div > div:nth-child(2) > div > svg > g:nth-child(8) > text"
         },
         {
@@ -41,63 +41,84 @@
     },
     {
       "path": "/services/denial-management/",
-      "issues": 96,
+      "issues": 7,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 54,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
-          "runner": "htmlcs",
-          "count": 42,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 7,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div > div > div:nth-child(1) > h1"
         }
       ]
     },
     {
       "path": "/services/cardiology-billing/",
-      "issues": 97,
+      "issues": 8,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 55,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
-          "runner": "htmlcs",
-          "count": 42,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 8,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(2) > div:nth-child(2) > div > div > span"
         }
       ]
     },
     {
       "path": "/pricing/",
-      "issues": 156,
+      "issues": 68,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 98,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 52,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div:nth-child(4) > div > div:nth-child(1) > span"
         },
         {
           "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
+          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.04:1. Recommendation:  change text colour to #fdfeff.",
           "runner": "htmlcs",
-          "count": 56,
+          "count": 14,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div:nth-child(4) > div > div:nth-child(2) > div > svg > g:nth-child(3) > text"
+        },
+        {
+          "code": "nested-interactive",
+          "message": "Interactive controls must not be nested (https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI)",
+          "runner": "axe",
+          "count": 1,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div:nth-child(4) > div > div:nth-child(2) > div"
+        },
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Fail",
+          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 3:1, but text in this element has a contrast ratio of 1.04:1. Recommendation:  change text colour to #fdfeff.",
+          "runner": "htmlcs",
+          "count": 1,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(4) > div:nth-child(4) > div > div:nth-child(2) > div > svg > g:nth-child(14) > text:nth-child(7)"
+        }
+      ]
+    },
+    {
+      "path": "/tools/",
+      "issues": 41,
+      "failedToLoad": false,
+      "rules": [
+        {
+          "code": "color-contrast",
+          "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
+          "runner": "axe",
+          "count": 25,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(3) > div:nth-child(4) > div > div:nth-child(1) > span"
+        },
+        {
+          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
+          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.04:1. Recommendation:  change text colour to #fdfeff.",
+          "runner": "htmlcs",
+          "count": 14,
           "sample": "html > body > div:nth-child(3) > section:nth-child(3) > div:nth-child(4) > div > div:nth-child(2) > div > svg > g:nth-child(3) > text"
         },
         {
@@ -117,99 +138,57 @@
       ]
     },
     {
-      "path": "/tools/",
-      "issues": 129,
-      "failedToLoad": false,
-      "rules": [
-        {
-          "code": "color-contrast",
-          "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
-          "runner": "axe",
-          "count": 71,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
-          "runner": "htmlcs",
-          "count": 56,
-          "sample": "html > body > div:nth-child(3) > section:nth-child(2) > div:nth-child(4) > div > div:nth-child(2) > div > svg > g:nth-child(3) > text"
-        },
-        {
-          "code": "nested-interactive",
-          "message": "Interactive controls must not be nested (https://dequeuniversity.com/rules/axe/4.13/nested-interactive?application=axeAPI)",
-          "runner": "axe",
-          "count": 1,
-          "sample": "html > body > div:nth-child(3) > section:nth-child(2) > div:nth-child(4) > div > div:nth-child(2) > div"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G145.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 3:1, but text in this element has a contrast ratio of 1.04:1. Recommendation:  change text colour to #fdfeff.",
-          "runner": "htmlcs",
-          "count": 1,
-          "sample": "html > body > div:nth-child(3) > section:nth-child(2) > div:nth-child(4) > div > div:nth-child(2) > div > svg > g:nth-child(14) > text:nth-child(7)"
-        }
-      ]
-    },
-    {
       "path": "/tools/denial-code-lookup/",
-      "issues": 150,
+      "issues": 20,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 106,
-          "sample": "html > body > div:nth-child(5) > section:nth-child(3) > div > div:nth-child(2) > div:nth-child(4) > div:nth-child(2) > button > span:nth-child(3)"
+          "count": 18,
+          "sample": "html > body > div:nth-child(5) > section:nth-child(3) > div > div:nth-child(2) > div:nth-child(7) > form > div:nth-child(1) > p:nth-child(2)"
         },
         {
           "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
+          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 2.74:1. Recommendation:  change background to #fdffff.",
           "runner": "htmlcs",
-          "count": 44,
-          "sample": "html > body > div:nth-child(5) > section:nth-child(3) > div > div:nth-child(2) > div:nth-child(6) > form > div:nth-child(1) > p:nth-child(2)"
+          "count": 2,
+          "sample": "html > body > div:nth-child(5) > section:nth-child(3) > div > div:nth-child(2) > div:nth-child(7) > form > div:nth-child(1) > p:nth-child(2)"
         }
       ]
     },
     {
       "path": "/blog/high-deductible-health-plan-patient-payment-strategies/",
-      "issues": 94,
+      "issues": 5,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 52,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
-          "runner": "htmlcs",
-          "count": 42,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 5,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(5) > div > a"
         }
       ]
     },
     {
       "path": "/glossary/",
-      "issues": 132,
+      "issues": 44,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 74,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 28,
+          "sample": "html > body > div:nth-child(3) > section > div:nth-child(4) > div > div:nth-child(1) > span"
         },
         {
           "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
+          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 1.04:1. Recommendation:  change text colour to #fdfeff.",
           "runner": "htmlcs",
-          "count": 56,
+          "count": 14,
           "sample": "html > body > div:nth-child(3) > section > div:nth-child(4) > div > div:nth-child(2) > div > svg > g:nth-child(3) > text"
         },
         {
@@ -230,43 +209,29 @@
     },
     {
       "path": "/payers/directory/",
-      "issues": 98,
+      "issues": 9,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 56,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
-          "runner": "htmlcs",
-          "count": 42,
-          "sample": "html > body > div:nth-child(3) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 9,
+          "sample": "html > body > div:nth-child(3) > section:nth-child(3) > div > div:nth-child(1)"
         }
       ]
     },
     {
       "path": "/free-assessment/",
-      "issues": 101,
+      "issues": 12,
       "failedToLoad": false,
       "rules": [
         {
           "code": "color-contrast",
           "message": "Elements must meet minimum color contrast ratio thresholds (https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI)",
           "runner": "axe",
-          "count": 59,
-          "sample": "html > body > div:nth-child(3) > div:nth-child(7) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
-        },
-        {
-          "code": "WCAG2AA.Principle1.Guideline1_4.1_4_3.G18.Fail",
-          "message": "This element has insufficient contrast at this conformance level. Expected a contrast ratio of at least 4.5:1, but text in this element has a contrast ratio of 3.23:1. Recommendation:  change text colour to #feffff.",
-          "runner": "htmlcs",
-          "count": 42,
-          "sample": "html > body > div:nth-child(3) > div:nth-child(7) > footer > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > p:nth-child(2)"
+          "count": 12,
+          "sample": "html > body > div:nth-child(4) > section:nth-child(3) > div:nth-child(2) > div:nth-child(1) > span"
         }
       ]
     }

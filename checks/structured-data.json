@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-22T14:39:44.751Z",
+  "generatedAt": "2026-12-06T22:11:03.214Z",
   "schemaOrgRelease": "30.1",
   "base": "https://aetherahealthcare.com",
   "templates": [
@@ -21,18 +21,19 @@
     {
       "template": "service",
       "path": "/services/denial-management/",
-      "blocks": 1,
+      "blocks": 2,
       "types": [
+        "BreadcrumbList",
         "Intangible",
+        "ItemList",
+        "ListItem",
         "Offer",
         "Organization",
         "PriceSpecification",
         "Service",
         "StructuredValue"
       ],
-      "missingRecommendedTypes": [
-        "BreadcrumbList"
-      ],
+      "missingRecommendedTypes": [],
       "problems": [
         {
           "severity": "recommendation",
@@ -85,16 +86,16 @@
     {
       "template": "pricing",
       "path": "/pricing/",
-      "blocks": 1,
+      "blocks": 2,
       "types": [
+        "BreadcrumbList",
         "Intangible",
         "ItemList",
+        "ListItem",
         "OfferCatalog",
         "Organization"
       ],
-      "missingRecommendedTypes": [
-        "BreadcrumbList"
-      ],
+      "missingRecommendedTypes": [],
       "problems": [
         {
           "severity": "warning",
@@ -119,11 +120,14 @@
     {
       "template": "tools-index",
       "path": "/tools/",
-      "blocks": 0,
-      "types": [],
-      "missingRecommendedTypes": [
-        "BreadcrumbList"
+      "blocks": 1,
+      "types": [
+        "BreadcrumbList",
+        "Intangible",
+        "ItemList",
+        "ListItem"
       ],
+      "missingRecommendedTypes": [],
       "problems": []
     },
     {
@@ -247,17 +251,18 @@
     {
       "template": "glossary",
       "path": "/glossary/",
-      "blocks": 1,
+      "blocks": 2,
       "types": [
+        "BreadcrumbList",
         "CreativeWork",
         "DefinedTerm",
         "DefinedTermSet",
         "Intangible",
+        "ItemList",
+        "ListItem",
         "Organization"
       ],
-      "missingRecommendedTypes": [
-        "BreadcrumbList"
-      ],
+      "missingRecommendedTypes": [],
       "problems": [
         {
           "severity": "recommendation",
@@ -282,30 +287,36 @@
     {
       "template": "payer-directory",
       "path": "/payers/directory/",
-      "blocks": 0,
-      "types": [],
-      "missingRecommendedTypes": [
-        "BreadcrumbList"
+      "blocks": 1,
+      "types": [
+        "BreadcrumbList",
+        "Intangible",
+        "ItemList",
+        "ListItem"
       ],
+      "missingRecommendedTypes": [],
       "problems": []
     },
     {
       "template": "free-assessment",
       "path": "/free-assessment/",
-      "blocks": 0,
-      "types": [],
-      "missingRecommendedTypes": [
-        "BreadcrumbList"
+      "blocks": 1,
+      "types": [
+        "BreadcrumbList",
+        "Intangible",
+        "ItemList",
+        "ListItem"
       ],
+      "missingRecommendedTypes": [],
       "problems": []
     }
   ],
   "summary": {
     "pagesChecked": 534,
-    "pagesWithoutStructuredData": 20,
+    "pagesWithoutStructuredData": 12,
     "pagesWithErrors": 0,
     "pagesWithOrganization": 510,
-    "pagesWithBreadcrumbs": 259
+    "pagesWithBreadcrumbs": 282
   },
   "bySection": {
     "/": {
@@ -350,7 +361,7 @@
     },
     "/compliance/": {
       "pages": 6,
-      "withJsonLd": 2,
+      "withJsonLd": 6,
       "withErrors": 0
     },
     "/contact/": {
@@ -375,7 +386,7 @@
     },
     "/free-assessment/": {
       "pages": 1,
-      "withJsonLd": 0,
+      "withJsonLd": 1,
       "withErrors": 0
     },
     "/glossary/": {
@@ -405,7 +416,7 @@
     },
     "/payers/": {
       "pages": 231,
-      "withJsonLd": 229,
+      "withJsonLd": 231,
       "withErrors": 0
     },
     "/pricing/": {
@@ -440,7 +451,7 @@
     },
     "/tools/": {
       "pages": 91,
-      "withJsonLd": 90,
+      "withJsonLd": 91,
       "withErrors": 0
     }
   },
@@ -450,21 +461,13 @@
     "/case-studies/",
     "/cms-references/",
     "/compare/",
-    "/compliance/baa/",
-    "/compliance/privacy-policy/",
-    "/compliance/security/",
-    "/compliance/terms-of-service/",
     "/decks/",
     "/for-billing-companies/",
-    "/free-assessment/",
     "/integrations/",
     "/medical-billing/",
     "/payer-services/",
-    "/payers/",
-    "/payers/directory/",
     "/schedule/",
-    "/state-of-denials/",
-    "/tools/"
+    "/state-of-denials/"
   ],
   "pagesWithErrors": []
 }
